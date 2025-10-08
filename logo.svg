@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="32" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <circle cx="64" cy="64" r="40" fill="#fff"/>
+    <path d="M64 38c-14 0-26 10-26 26 0 16 12 26 26 26s26-10 26-26c0-16-12-26-26-26zm0 48c-12.15 0-22-8.85-22-22s9.85-22 22-22 22 8.85 22 22-9.85 22-22 22z" fill="#2563eb"/>
+    <path d="M64 54a10 10 0 1 1 0 20 10 10 0 0 1 0-20z" fill="#10b981"/>
+    <text x="64" y="72" text-anchor="middle" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#2563eb" font-weight="bold">ONE</text>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2563eb" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+</svg>

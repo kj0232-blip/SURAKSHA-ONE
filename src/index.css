@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Suraksha One - Indian Tricolor Theme */
+    --background: 220 26% 14%;
+    --foreground: 0 0% 98%;
+
+    --card: 220 26% 16%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 220 26% 16%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Navy Blue - Primary Government Color */
+    --primary: 217 91% 32%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 217 91% 45%;
+
+    /* Saffron Orange - Secondary */
+    --secondary: 24 95% 53%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-glow: 24 95% 65%;
+
+    /* Emerald Green - Accent */
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 98%;
+    --accent-glow: 160 84% 52%;
+
+    --muted: 220 26% 20%;
+    --muted-foreground: 220 10% 65%;
+
+    /* Emergency Red for SOS */
+    --destructive: 0 84% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --emergency: 0 90% 60%;
+    --emergency-glow: 0 90% 75%;
+
+    /* Success Green for Safety */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning Orange */
+    --warning: 45 93% 58%;
+    --warning-foreground: 0 0% 10%;
+
+    --border: 220 26% 24%;
+    --input: 220 26% 20%;
+    --ring: 217 91% 45%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-tricolor: linear-gradient(135deg, hsl(24 95% 53%), hsl(0 0% 98%), hsl(160 84% 39%));
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 32%), hsl(217 91% 45%));
+    --gradient-hero: linear-gradient(135deg, hsl(220 26% 14%), hsl(217 91% 32%));
+    --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(217 91% 45% / 0.3);
+    --shadow-emergency: 0 0 30px hsl(0 90% 60% / 0.4);
+    --shadow-success: 0 0 25px hsl(142 76% 36% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 220 26% 16%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 217 91% 32%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 220 26% 20%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 220 26% 24%;
+    --sidebar-ring: 217 91% 45%;
+  }
+
+  .dark {
+    /* Dark mode inherits the same tricolor theme */
+    --background: 220 26% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 26% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 26% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 24 95% 60%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 220 26% 12%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 160 84% 45%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 220 26% 18%;
+    --input: 220 26% 12%;
+    --ring: 217 91% 55%;
+
+    --sidebar-background: 220 26% 10%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: 217 91% 45%;
+    --sidebar-primary-foreground: 0 0% 95%;
+    --sidebar-accent: 220 26% 14%;
+    --sidebar-accent-foreground: 0 0% 85%;
+    --sidebar-border: 220 26% 18%;
+    --sidebar-ring: 217 91% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-0;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
